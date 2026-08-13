@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>经营透视智能体</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div>
+        <h1>经营透视智能体</h1>
+        <p>上传经营 Excel，后台分析并生成报告</p>
+      </div>
+      <a href="/docs" target="_blank">API 文档</a>
+    </header>
+
+    <section class="card">
+      <h2>新建分析任务</h2>
+      <label class="field">
+        <span>Excel 文件</span>
+        <input id="files" type="file" accept=".xlsx" multiple>
+      </label>
+      <label class="field">
+        <span>事业部名称</span>
+        <input id="buName" type="text" placeholder="可选">
+      </label>
+      <label class="check">
+        <input id="runLlm" type="checkbox">
+        <span>启用 DeepSeek 深度叙事</span>
+      </label>
+      <button id="createBtn">创建任务</button>
+      <div id="createError" class="error"></div>
+    </section>
+
+    <section class="card">
+      <div class="section-title">
+        <h2>任务列表</h2>
+        <button class="ghost" id="refreshBtn">刷新</button>
+      </div>
+      <div id="jobs" class="jobs"></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

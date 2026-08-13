@@ -1,0 +1,138 @@
+# Excel row mappings
+rows:
+  体验营: 5
+  初阶: 6
+  中阶: 7
+  高阶: 8
+  四阶: 9
+  横复本项目: 16
+  收入: 17
+  复购占比: 19
+  未完课: 20
+  外部获客: 27
+  内部获客: 28
+  转介绍佣金: 31
+  变动人工: 34
+  变动成本: 37
+  毛利润: 39
+  固定成本: 46
+  总成本: 47
+  净利润: 50
+  最终净利润: 54
+  净利率: 55
+  目标净利率: 56
+  扣未完课净利: 59
+  销售薪资: 64
+  销售提成: 65
+  复购薪资: 69
+  复购提成: 70
+
+# Internal acquisition rate constants (品类→内部获客占比%)
+internal_rates:
+  瑜伽-杨淇: 2
+  普拉提-魏巍: 3
+  东方养正瑜伽-陈浙南: 18
+  中医变美-石今如: 5
+  面部瑜伽驻颜-周莹: 28
+  逆龄女神瑜伽-唐幼馨: 54
+  舞蹈-任春晓: 0
+  占星-陈安逸: 40
+  食养-: 25
+  体质食养: 25
+  儿童健康: 30
+  一杰: 10
+  default: 5
+
+# Category track keywords
+acquisition_keywords:
+  - 瑜伽-杨淇
+  - 东方养正
+  - 普拉提
+  - 中医变美
+  - 舞蹈
+  - 占星
+  - 中医
+  - 一杰
+
+deep_keywords:
+  - 逆龄女神
+  - 面部驻颜
+
+# Track thresholds
+track_thresholds:
+  deep_internal_rate: 25
+  acquisition_external_rate: 35
+
+# US-003: Rule engine thresholds
+rules:
+  # S1 thresholds
+  profit_concentration_red: 80
+  profit_concentration_yellow: 60
+  category_count_warning: 20
+  acquisition_share_warning: 70
+  revenue_share_tail: 5
+  margin_red: -15
+  margin_orange: -5
+  growth_gp_warning: 30
+  deep_share_warning: 20
+
+  # S2 thresholds
+  r1_lethal: 30
+  r1_warning: 40
+  r2_healthy: 50
+
+  # S3 thresholds
+  ext_dependency_red: 50
+  ext_dependency_orange: 30
+  intake_warning_red: 0.6
+  intake_warning_yellow: 0.8
+  int_share_warning: 5
+  int_share_green: 10
+  referral_share_warning: 1.0
+  gap_green: 5
+  gap_yellow: 10
+
+  # S5 thresholds
+  rate_gap_red: 5
+  deferred_warning: 0.2
+  rep_share_warning: 50
+  volatility_warning: 30
+
+  # S6 thresholds
+  fix_cost_red: 70
+  var_cost_warning: 80
+  margin_safety_green: 30
+  margin_safety_yellow: 10
+  lab_cost_warning: 30
+
+  # S10 thresholds
+  destroy_warning: 20
+  destroy_orange: 15
+  h1_share_warning: 70
+  h2_share_warning: 15
+
+  # Lifecycle
+  lifecycle_growth_threshold: 15
+  lifecycle_decline_threshold: -15
+  lifecycle_mature_rev: 100
+  lifecycle_min_months: 3
+
+  # Incubation
+  incubation_months_threshold: 12
+  incubation_loss_threshold: -200
+
+  # Score weights - Acquisition type
+  score_acq_weights:
+    acquisition: 0.30
+    product: 0.20
+    retention: 0.25
+    momentum: 0.15
+    profit: 0.10
+
+  # Score weights - Deep type
+  score_deep_weights:
+    penetration: 0.25
+    retention: 0.25
+    value: 0.20
+    momentum: 0.15
+    feedback: 0.15

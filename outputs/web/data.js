@@ -1,1 +1,0 @@
-window.__JT_FACTS__={};window.__JT_NARRATIONS__={};window.__JT_CONSULTATION_QUESTIONS__={questions:[]};

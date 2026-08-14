@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>经营透视智能体 v4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+</head>
+<body>
+<aside class="side" id="sidebar">
+  <div class="side-head"><div class="logo">经营透视智能体</div><div class="sub">对标高维学堂 · v4</div><div class="data-info" id="dataTimestamp"></div></div>
+  <div class="side-nav" id="nav"></div>
+</aside>
+<div class="side-backdrop" id="sideBackdrop" onclick="toggleSide()"></div>
+<main class="main" id="main">
+  <header class="top-bar" id="topbar">
+    <div class="top-bar-left"><button class="mobile-menu-btn" onclick="toggleSide()">&#9776;</button><h1 id="stepTitle">企业建档</h1><span class="step-ind" id="stepInd">1/8</span></div>
+    <div style="display:flex;align-items:center;gap:10px"><span class="ts" id="dataTimestamp2"></span></div>
+  </header>
+  <div class="content" id="content"><div class="loading"><div class="loading-spinner"></div><p style="margin-top:12px">加载中...</p></div></div>
+  <div class="chat-resp" id="chatResponse" style="display:none"></div>
+</main>
+<footer class="chat-bar" id="chatbar">
+  <input type="text" id="chatInput" placeholder="向经营分析助手提问（Enter 发送）..." onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sc();}">
+  <button class="btn btn-primary" onclick="sc()">发送</button>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

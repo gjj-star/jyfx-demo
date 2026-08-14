@@ -1,0 +1,20 @@
+# 密钥与环境（绝不提交）
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# 运行时数据
+uploads/
+*.db
+*.db-shm
+*.db-wal
+
+# 构建产物
+build/
+dist/
+*.spec
